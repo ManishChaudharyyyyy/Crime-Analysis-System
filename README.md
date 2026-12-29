@@ -1,33 +1,31 @@
 # Crime Analysis System
 
-A simple Python project for crime data exploration and analysis. This repository currently contains a single script:
+A menu-driven Python application for exploring the included [crime dataset](crime_csv.csv). Inspect a pandas DataFrame, select rows and columns, sort records and compare distributions with Matplotlib.
 
-- `Crime_ex.py`: Main entry point for the analysis.
+## Run locally
 
-## Prerequisites
-- Python 3.9+ (tested on Windows)
+Use Python 3.9+ and run these commands from the repository root. The script opens an interactive menu and charts require a graphical desktop.
 
-## Quick Start (Windows PowerShell)
-```powershell
-# Optionally create and activate a virtual environment
-py -3 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-
-# If you add dependencies later, install them with:
-# pip install -r requirements.txt
-
-# Run the script
+```sh
+python -m pip install pandas numpy matplotlib
 python Crime_ex.py
 ```
 
-## Project Structure
-```
-Crime_ex.py
-```
+Use your own Python environment. The script uses the standard library version of pathlib.
 
-## Development Notes
-- If you later introduce third‑party libraries, add a `requirements.txt` and update this README accordingly.
-- Consider organizing modules into folders as the project grows (e.g., `src/`, `data/`, `notebooks/`).
+## First run
 
-## Repository
-This code is tracked in GitHub at: https://github.com/ManishChaudhary-git/Crime-Analysis-System.git
+| Menu | What to try |
+| --- | --- |
+| 1 | Read the CSV from the working directory |
+| 2 | Inspect column labels and DataFrame dimensions |
+| 3 | Compare selected rows or sort values |
+| 4 | Experiment with changes to the in-memory data |
+| 5 | Draw a line chart, bar chart or histogram |
+| 6 | Exit |
+
+Start with the dimensions, inspect a few rows and then choose a chart. Close the chart window to return to the program. The script does not automatically save edits to the source CSV.
+
+## Scope
+
+[Crime_ex.py](Crime_ex.py) is a descriptive analysis exercise. Treat the charts as summaries of the included records. Comparisons between regions require additional context such as population, time period and reporting coverage.
